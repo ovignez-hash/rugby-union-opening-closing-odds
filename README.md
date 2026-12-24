@@ -4,7 +4,7 @@
 
 The full dataset puts **the opening and the closing odds of 17 bookmakers side by side, match by match**, on the winner (1X2 and 2-way), the handicap and the total points, **each price with the time it was recorded** (UTC). 12 competitions: Top 14, Pro D2, Premiership, United Rugby Championship, Champions Cup, Challenge Cup, Super Rugby, Six Nations, Rugby Championship, World Cup, international tests, Lions tours and representative matches.
 
-🏉 **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/klqufw?utm_source=github&utm_medium=dataset&utm_campaign=rugby_odds&utm_content=hero)** — 10,500 matches, February 2016 to November 30, 2026
+🏉 **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/rugby-union-opening-closing-odds/?utm_source=github&utm_medium=dataset&utm_campaign=rugby_odds&utm_content=hero)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/klqufw?utm_source=github&utm_medium=dataset&utm_campaign=rugby_odds&utm_content=hero) — 10,500 matches, February 2016 to November 30, 2026
 
 ---
 
@@ -121,6 +121,6 @@ Also on [Hugging Face](https://huggingface.co/datasets/oliviersportsdata/Rugby-U
 
 ---
 
-👉 🏉 **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/klqufw?utm_source=github&utm_medium=dataset&utm_campaign=rugby_odds&utm_content=bottom)** 👈
+👉 🏉 **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/rugby-union-opening-closing-odds/?utm_source=github&utm_medium=dataset&utm_campaign=rugby_odds&utm_content=bottom)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/klqufw?utm_source=github&utm_medium=dataset&utm_campaign=rugby_odds&utm_content=bottom) 👈
 
 *Olivier Sports Data — From Chicken Area 🐔*
