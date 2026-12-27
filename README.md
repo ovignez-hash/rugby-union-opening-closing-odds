@@ -113,9 +113,9 @@ The match statistics, the players and the timelines are in a separate file, with
 Sample: free to explore and evaluate.
 Full file: single commercial user. Use the data as you wish, including the models, predictions and products you sell. Redistribution and resale of the files, or of the raw data in another format, are not permitted.
 
-**This public sample is free. If you are evaluating a purchase, a short tailored sample is also free once we have agreed on the scope and the price: up to 25 matches, from a list of your choice or picked at random by me within the scope you describe.**
+**Custom samples are free for everyone: up to 25 matches, from your own list or picked at random by me.** No strings attached: it is your request and your custom file, and the sample is simply what you asked me to build for you. Just curious? Save yourself the wait: the public sample on this page is free too, and ready to download. Larger or multi-season custom extracts are paid services.
 
-A question before buying: contact@oliviersportsdata.com
+A question or a custom sample: contact@oliviersportsdata.com
 
 Also on [Hugging Face](https://huggingface.co/datasets/oliviersportsdata/Rugby-Union-Opening-Closing-Odds-Pinnacle-Bet365), with a table viewer.
 
